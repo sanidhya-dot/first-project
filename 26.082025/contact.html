@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us -Enetvia</title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>Your Company</h1>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact" class="active">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu-btn">☰</div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Get In Touch</h1>
+                <p>We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main">
+        <div class="container">
+            <!-- Contact Information Section -->
+            <section class="contact-info-section">
+                <div class="info-cards">
+                    <div class="info-card">
+                        <div class="card-icon">📍</div>
+                        <h3>Visit Us</h3>
+                        <p>123 Business Avenue<br>Suite 100<br>City, State 12345</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="card-icon">📞</div>
+                        <h3>Call Us</h3>
+                        <p>Main: +1 (555) 123-4567<br>Support: +1 (555) 123-4568<br>Mon-Fri: 9AM-6PM EST</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="card-icon">📧</div>
+                        <h3>Email Us</h3>
+                        <p>info@yourcompany.com<br>support@yourcompany.com<br>sales@yourcompany.com</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="card-icon">🌐</div>
+                        <h3>Follow Us</h3>
+                        <div class="social-links">
+                            <a href="#" class="social-link">LinkedIn</a>
+                            <a href="#" class="social-link">Twitter</a>
+                            <a href="#" class="social-link">Facebook</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Form and Map Section -->
+            <section class="contact-main">
+                <div class="contact-grid">
+                    <!-- Contact Form -->
+                    <div class="form-section">
+                        <h2>Send Us a Message</h2>
+                        <form class="contact-form" action="#" method="POST">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="firstName">First Name *</label>
+                                    <input type="text" id="firstName" name="firstName" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="lastName">Last Name *</label>
+                                    <input type="text" id="lastName" name="lastName" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="email">Email Address *</label>
+                                    <input type="email" id="email" name="email" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="phone">Phone Number</label>
+                                    <input type="tel" id="phone" name="phone">
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="company">Company Name</label>
+                                <input type="text" id="company" name="company">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="subject">Subject *</label>
+                                <select id="subject" name="subject" required>
+                                    <option value="">Select a subject</option>
+                                    <option value="general">General Inquiry</option>
+                                    <option value="support">Technical Support</option>
+                                    <option value="sales">Sales Question</option>
+                                    <option value="partnership">Partnership</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Message *</label>
+                                <textarea id="message" name="message" rows="6" required placeholder="Tell us more about your inquiry..."></textarea>
+                            </div>
+
+                            <div class="form-group checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="newsletter">
+                                    <span class="checkmark"></span>
+                                    Subscribe to our newsletter for updates and news
+                                </label>
+                            </div>
+
+                            <button type="submit" class="submit-btn">Send Message</button>
+                        </form>
+                    </div>
+
+                    <!-- Map and Additional Info -->
+                    <div class="map-section">
+                        <h2>Find Our Office</h2>
+                        <div class="map-placeholder">
+                            <div class="map-content">
+                                <div class="map-icon">🗺️</div>
+                                <p>Interactive Map</p>
+                                <small>123 Business Avenue, Suite 100<br>City, State 12345</small>
+                            </div>
+                        </div>
+                        
+                        <div class="office-hours">
+                            <h3>Office Hours</h3>
+                            <div class="hours-list">
+                                <div class="hour-item">
+                                    <span>Monday - Friday</span>
+                                    <span>9:00 AM - 6:00 PM</span>
+                                </div>
+                                <div class="hour-item">
+                                    <span>Saturday</span>
+                                    <span>10:00 AM - 4:00 PM</span>
+                                </div>
+                                <div class="hour-item">
+                                    <span>Sunday</span>
+                                    <span>Closed</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="emergency-contact">
+                            <h3>Emergency Support</h3>
+                            <p>For urgent technical issues:</p>
+                            <a href="tel:+15551234569" class="emergency-phone">+1 (555) 123-4569</a>
+                            <small>Available 24/7 for existing clients</small>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FAQ Section -->
+            <section class="faq-section">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <h4>How quickly do you respond to inquiries?</h4>
+                        <p>We typically respond to all inquiries within 24 hours during business days. For urgent matters, please call our main line.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>Do you offer free consultations?</h4>
+                        <p>Yes! We offer a complimentary 30-minute consultation to discuss your needs and how we can help your business.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>What's the best way to reach you?</h4>
+                        <p>For general inquiries, email works best. For urgent support issues, please call our support line directly.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>Do you work with international clients?</h4>
+                        <p>Absolutely! We work with clients worldwide and can accommodate different time zones for meetings and support.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Your Company</h3>
+                    <p>Building the future, one solution at a time.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link">LinkedIn</a>
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">Facebook</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#consulting">Consulting</a></li>
+                        <li><a href="#development">Development</a></li>
+                        <li><a href="#support">Support</a></li>
+                        <li><a href="#training">Training</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>📧 info@yourcompany.com</p>
+                    <p>📞 +1 (555) 123-4567</p>
+                    <p>📍 123 Business Ave, City, State</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Your Company Name. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple form validation and mobile menu toggle
+        document.addEventListener('DOMContentLoaded', function() {
+            // Mobile menu toggle
+            const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+            const nav = document.querySelector('.nav');
+            
+            if (mobileMenuBtn) {
+                mobileMenuBtn.addEventListener('click', function() {
+                    nav.classList.toggle('active');
+                });
+            }
+
+            // Form submission handling
+            const form = document.querySelector('.contact-form');
+            if (form) {
+                form.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    alert('Thank you for your message! We will get back to you soon.');
+                    form.reset();
+                });
+            }
+        });
+    </script>
+</body>
+</html>

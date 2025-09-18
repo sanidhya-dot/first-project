@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Navbar Example</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Navbar container */
+    .navbar {
+      background-color: #333;
+      overflow: hidden;
+    }
+
+    /* Navbar links */
+    .navbar a {
+      float: left;
+      display: block;
+      color: white;
+      text-align: center;
+      padding: 14px 20px;
+      text-decoration: none;
+    }
+
+    /* Change color on hover */
+    .navbar a:hover {
+      background-color: #575757;
+      color: white;
+    }
+
+    /* Responsive navbar */
+    @media screen and (max-width: 600px) {
+      .navbar a {
+        float: none;
+        width: 100%;
+      }
+
+    }
+    .HEADING{ color: green;}
+  </style>
+</head>
+<body>
+
+  <div class="navbar">
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <div style="padding:20px;">
+    <h2 class="HEADING">Welcome to My Website</h2>
+    <p>This is a simple navbar example.</p>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Banner Example</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Banner Section */
+    .banner {
+      background-image: url("https://via.placeholder.com/1600x500"); /* Replace with your banner image */
+      background-size: cover;
+      background-position: center;
+      height: 500px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-align: center;
+      position: relative;
+    }
+
+    /* Overlay effect */
+    .banner::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0, 0, 0, 0.5);
+    }
+
+    /* Banner content */
+    .banner-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .banner h1 {
+      font-size: 3em;
+      margin: 0;
+    }
+
+    .banner p {
+      font-size: 1.2em;
+      margin-top: 10px;
+    }
+
+    .banner button {
+      margin-top: 20px;
+      padding: 12px 24px;
+      font-size: 16px;
+      border: none;
+      border-radius: 5px;
+      background-color: #ff6600;
+      color: white;
+      cursor: pointer;
+    }
+
+    .banner button:hover {
+      background-color: #e65c00;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Banner Section -->
+  <div class="banner">
+    <div class="banner-content">
+      <h1>Welcome to Our Website</h1>
+      <p>Your success starts here with us</p>
+      <button>Get Started</button>
+    </div>  
+</div>
+<meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Categories</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .categories {
+      padding: 50px 20px;
+      text-align: center;
+      background-color: #f9f9f9;
+    }
+
+    .categories h2 {
+      font-size: 2.5em;
+      margin-bottom: 40px;
+      color: #333;
+    }
+
+    .category-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .category-card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      cursor: pointer;
+    }
+
+    .category-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    }
+
+    .category-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .category-card h3 {
+      margin: 15px 0;
+      color: #333;
+    }
+
+    .category-card p {
+      color: #666;
+      padding: 0 15px 20px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Product Categories Section -->
+  <section class="categories">
+    <h2>Our Product Categories</h2>
+    <div class="category-container">
+      <div class="category-card">
+        <img src="https://via.placeholder.com/400x250?text=Electronics" alt="Electronics">
+        <h3>Electronics</h3>
+        <p>Latest gadgets, mobiles, and accessories.</p>
+      </div>
+      <div class="category-card">
+        <img src="https://via.placeholder.com/400x250?text=Fashion" alt="Fashion">
+        <h3>Fashion</h3>
+        <p>Trendy clothing, shoes, and lifestyle items.</p>
+      </div>
+      <div class="category-card">
+        <img src="https://via.placeholder.com/400x250?text=Home+Decor" alt="Home Decor">
+        <h3>Home Decor</h3>
+        <p>Beautiful furniture and home essentials.</p>
+      </div>
+      <div class="category-card">
+        <img src="https://via.placeholder.com/400x250?text=Sports" alt="Sports">
+        <h3>Sports</h3>
+        <p>Fitness equipment and sports accessories.</p>
+      </div>
+    </div>
+  </section>
+
+
+</body>
+</html>

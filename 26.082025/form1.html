@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+    <style>
+
+
+
+.form{
+    width: 10px;
+    height: 15px;
+
+}
+#output:{color: red;}
+#input:{color: green;}
+    </style>
+
+    
+    
+    <body>
+         <div class="form">
+        <h1>
+        user form
+    </h1>
+   
+       <input type="text" id="nameinput" placeholder="enter your name">
+       <input type="email" id="emailinput" placeholder="enter your email">
+       <input type="number" id="numberinput" placeholder="enter your number">
+       <input type="password" id="passwordinput" placeholder="enter your password">
+
+       <button onclick="printname()">submit</button>
+
+       <div id="output"></div>
+       <div id="input"></div>
+     
+  
+
+    </div>
+
+    <script>
+        function printname()  {
+            const name = document.getElementById("nameinput").value;
+            // document.getElementById("output").innerText = name;
+
+const email = document.getElementById("emailinput").value;
+// document.getElementById("input").innerText = email;
+
+const number = document.getElementById("numberinput").value;
+// document.getElementById("ooutput").innerText = number;
+
+const password = document.getElementById("passwordinput").value;
+// document.getElementById("iinput").innerText = password;
+
+if(name===''||email===''||number===''||password===''){
+    document.getElementById("input").innerText="enter value"
+
+}
+else{document.getElementById("output").innerText= name + email + number + password
+
+}
+
+
+
+        }
+    </script>
+    
+    
+    
+    
+    
+    
+    </body>
+    <div\>
+        
+
+</html>

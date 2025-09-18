@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        .form {
+            width: 300px;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+        }
+
+        #output {
+            color: red;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="form">
+        <h1>User Form</h1>
+
+        <input type="text" id="nameinput" placeholder="Enter your name"><br><br>
+        <input type="email" id="emailinput" placeholder="Enter your email"><br><br>
+        <input type="number" id="numberinput" placeholder="Enter your number"><br><br>
+        <input type="password" id="passwordinput" placeholder="Enter your password"><br><br>
+
+        <button onclick="printname()">Submit</button>
+
+        <div id="output"></div>
+    </div>
+
+    <script>
+        function printname() {
+            const nameField = document.getElementById("nameinput");
+            const emailField = document.getElementById("emailinput");
+            const numberField = document.getElementById("numberinput");
+            const passwordField = document.getElementById("passwordinput");
+
+            if (
+                nameField.value === '' || 
+                emailField.value === '' || 
+                numberField.value === '' || 
+                passwordField.value === ''
+            ) {
+                document.getElementById("output").innerText = "⚠ Please enter all values";
+            } else {
+                document.getElementById("output").innerText = "";
+
+                // put details back into input fields
+                nameField.value = "Name: " + nameField.value;
+                emailField.value = "Email: " + emailField.value;
+                numberField.value = "Number: " + numberField.value;
+                passwordField.value = "Password: " + passwordField.value;
+            }
+        }
+    </script>
+</body>
+</html>
